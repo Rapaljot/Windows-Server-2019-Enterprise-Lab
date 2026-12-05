@@ -634,7 +634,7 @@ I recorded the existing IPv4 address, subnet mask, default gateway, and DNS serv
 | Network Setting | Existing Configuration  |
 | --------------- | ----------------------- |
 | Computer Name   | DC01                    |
-| IPv4 Address    | 192.168.164.129    |
+| IPv4 Address    | 192.168.164.10    |
 | Subnet Mask     | 255.255.255.0   |
 | Default Gateway | 192.168.164.2       |
 | DHCP Enabled    | Yes                |
@@ -766,8 +766,6 @@ The subnet mask determines which portion of the IP address identifies the local 
 
 The default gateway is used to send traffic to destinations outside the local subnet.
 
-> These are demonstration values. The actual configuration must match the VMware virtual network.
-
 ![alt text](../images/03-initial-server-configuration/16-static-ip-configuration.png)
 
 *Figure 16: Assigning a static IPv4 address to Windows Server 2019.*
@@ -855,7 +853,7 @@ For the example network:
 ```text
 Host Name . . . . . . . . . : DC01
 DHCP Enabled . . . . . . . : No
-IPv4 Address . . . . . . . : 192.168.164.129
+IPv4 Address . . . . . . . : 192.168.164.10
 Subnet Mask . . . . . . .  : 255.255.255.0
 Default Gateway . . . . .  : 192.168.164.2
 ```
@@ -901,7 +899,7 @@ Next, I tested the IP address configured on DC01.
 For the example network, I executed:
 
 ```cmd
-ping 192.168.164.129
+ping 192.168.164.10
 ```
 
 ### Purpose
